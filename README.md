@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [0978-longest-turbulent-subarray](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0978-longest-turbulent-subarray) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1051-height-checker](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1051-height-checker) |
 | [1219-path-with-maximum-gold](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1219-path-with-maximum-gold) |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0198-house-robber) |
 | [0410-split-array-largest-sum](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0410-split-array-largest-sum) |
+| [0978-longest-turbulent-subarray](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0978-longest-turbulent-subarray) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
@@ -450,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0567-permutation-in-string) |
+| [0978-longest-turbulent-subarray](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0978-longest-turbulent-subarray) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Bracket Sequences
 |  |
