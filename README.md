@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0791-custom-sort-string](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0791-custom-sort-string) |
+| [0792-number-of-matching-subsequences](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0792-number-of-matching-subsequences) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2295-replace-elements-in-an-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0775-global-and-local-inversions](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0775-global-and-local-inversions) |
+| [0792-number-of-matching-subsequences](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0792-number-of-matching-subsequences) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0905-sort-array-by-parity](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0686-repeated-string-match](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0686-repeated-string-match) |
 | [0791-custom-sort-string](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0791-custom-sort-string) |
+| [0792-number-of-matching-subsequences](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0792-number-of-matching-subsequences) |
 | [0844-backspace-string-compare](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [1844-replace-all-digits-with-characters](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -347,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0198-house-robber) |
 | [0410-split-array-largest-sum](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0410-split-array-largest-sum) |
+| [0792-number-of-matching-subsequences](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0792-number-of-matching-subsequences) |
 | [0978-longest-turbulent-subarray](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0978-longest-turbulent-subarray) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
@@ -377,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0791-custom-sort-string](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0791-custom-sort-string) |
+| [0792-number-of-matching-subsequences](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0792-number-of-matching-subsequences) |
 | [0905-sort-array-by-parity](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0922-sort-array-by-parity-ii) |
@@ -426,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
+| [0792-number-of-matching-subsequences](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0792-number-of-matching-subsequences) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -569,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [0792-number-of-matching-subsequences](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0792-number-of-matching-subsequences) |
 ## String Matching
 |  |
 | ------- |
