@@ -1,29 +1,15 @@
 class Solution {
 public:
     bool isSubsequence(string s, string t) {
-        unordered_map<char,vector<int>> mp;
 
-        for(int i = 0; i < t.size(); i++)
+        int i = 0, j = 0;
+
+        while(i < s.size() && j < t.size())
         {
-            mp[t[i]].push_back(i);
+            if(s[i] == t[j]) i++;
+            j++;
         }
-
-        int prev = -1;
-        for(int i = 0; i < s.size(); i++)
-        {
-            if(mp.find(s[i]) == mp.end()) return false;
-            else
-            {
-                auto &v = mp[s[i]];
-
-                auto it = upper_bound(v.begin(),v.end(),prev);
-
-                if(it == v.end()) return false;
-                else prev = *it;
-            }
-
-        }
-
-        return true;
+        
+        return i == s.size();
     }
 };
