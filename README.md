@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Hash Table
 |  |
 | ------- |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 ## Tree
 |  |
 | ------- |
@@ -365,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0410-split-array-largest-sum) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2171-removing-minimum-number-of-magic-beans) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
