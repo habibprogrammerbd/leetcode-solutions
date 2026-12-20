@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0844-backspace-string-compare](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2104-sum-of-subarray-ranges](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Array
 |  |
 | ------- |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
+| [2104-sum-of-subarray-ranges](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2226-maximum-candies-allocated-to-k-children) |
@@ -559,6 +561,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0402-remove-k-digits](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0402-remove-k-digits) |
+| [2104-sum-of-subarray-ranges](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Matrix
 |  |
 | ------- |
