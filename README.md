@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2295-replace-elements-in-an-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
 | ------- |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Tree
 |  |
 | ------- |
@@ -376,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
@@ -402,11 +405,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1051-height-checker) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2171-removing-minimum-number-of-magic-beans) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/0169-majority-element) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
