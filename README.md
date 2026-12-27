@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2295-replace-elements-in-an-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
