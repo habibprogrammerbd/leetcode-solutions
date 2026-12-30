@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2256-minimum-average-difference](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2381-shifting-letters-ii](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2381-shifting-letters-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3355-zero-array-transformation-i](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3355-zero-array-transformation-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2381-shifting-letters-ii](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2381-shifting-letters-ii) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3894-traffic-signal-color) |
@@ -452,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1854-maximum-population-year](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1854-maximum-population-year) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2256-minimum-average-difference](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+| [2381-shifting-letters-ii](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2381-shifting-letters-ii) |
 | [3355-zero-array-transformation-i](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3355-zero-array-transformation-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Quicksort
