@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2965-find-missing-and-repeated-values) |
+| [3355-zero-array-transformation-i](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3355-zero-array-transformation-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -447,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1854-maximum-population-year](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/1854-maximum-population-year) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2256-minimum-average-difference](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+| [3355-zero-array-transformation-i](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3355-zero-array-transformation-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/habibprogrammerbd/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Quicksort
 |  |
