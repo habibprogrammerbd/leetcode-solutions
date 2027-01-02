@@ -11,8 +11,6 @@ public:
             }
         }
 
-        for(auto x : mp) cout << x << " ";
-
         if(mp.empty() || mp.size() == 1) return -1;
 
         return *prev(mp.end(),2);
